@@ -53,7 +53,7 @@ EN_CHALLENGE = header_en("prog") + f'''
 
 <section class="sec"><div class="w">
 <div class="grid2" style="gap:48px;margin-bottom:10px"><div><p class="kick">Now</p><h2 class="h2" style="font-size:32px">What happens now</h2></div><div><p class="kick">Imagine</p><h2 class="h2" style="font-size:32px">The same moment, a different experience</h2></div></div>
-{pair("There&#8217;s a silence in the meeting. &#8216;I&#8217;ll do it.&#8217; It&#8217;s out before you&#8217;ve decided.", "The same silence. Your body stays calm. You choose for yourself whether to take something on.")}
+{pair("A colleague sighs: &#8216;I really can&#8217;t take on anything more right now.&#8217; &#8216;I&#8217;ll pick it up.&#8217; It&#8217;s out before you&#8217;ve decided.", "The same sigh. Your body stays calmer. You feel your own room, and choose for yourself whether to take something on.")}
 {pair("Your partner says something in that one tone of voice. You snap, or you withdraw.", "You hear the tone. You stay with yourself, and say what you actually meant.")}
 {pair("A colleague gives you feedback. You start explaining, defending, justifying.", "You hear what is being said, without the old reaction taking over the conversation.")}
 {pair("Afterwards you know exactly what you would rather have done. But in the moment, that choice didn&#8217;t seem to be there.", "The choice is simply there. Nothing spectacular. Often perfectly ordinary.")}
@@ -104,16 +104,16 @@ EN_CHALLENGE = header_en("prog") + f'''
 </div></section>
 
 <section class="sec"><div class="w">
-<p class="kick">From practice</p>
-<h2 class="h2" style="max-width:760px">What that looks like in real life</h2>
+<p class="kick">An example</p>
+<h2 class="h2" style="max-width:760px">What that looks like</h2>
 <div class="row top" style="gap:56px;margin-top:20px">
 <div class="c1 card">
-<p class="cap">Sanne, 46, HR manager</p>
-<p class="p">Sanne knows her pattern inside out. She takes everything on. Years of therapy and piles of books have shown her where it came from. After her burnout, she genuinely changed things: fewer hours, boundaries, saying no. For months it goes well.</p>
-<p class="p">Then, during a meeting, there is a silence after someone asks who will take on a project. &#8220;I&#8217;ll do it.&#8221; She hears herself say it before she has decided.</p>
-<p class="p">A few weeks later, there is another silence. She notices it, but her body stays calm. She thinks: &#8220;I don&#8217;t have to do anything.&#8221; A colleague says, &#8220;I&#8217;ll do it.&#8221;</p>
-<p class="p" style="margin:0"><span class="cam" style="font-weight:600">She is still someone who takes initiative. Now she does it when she chooses.</span></p>
-<p class="ps" style="margin-top:18px;font-size:13px;color:#7A6A5A">Example from practice, from the Pattern Reset Handbook.</p>
+<p class="cap">Example case &#183; Sanne, 46, HR manager</p>
+<p class="p">Sanne knows her pattern inside out: she takes everything on. She knows where it came from: a mother who was often ill. When Sanne needed help, she heard: &#8216;I really can&#8217;t take on anything more right now.&#8217; After her burnout, she changed things: fewer hours, boundaries, saying no. For months it goes well.</p>
+<p class="p">Then, in a meeting, an extra task is handed out. A colleague sighs, in that same tired tone: &#8216;I really can&#8217;t take on anything more right now.&#8217; &#8216;I&#8217;ll pick it up,&#8217; says Sanne, although her own diary is full too. First relief. Later the extra load.</p>
+<p class="p">A few weeks later, a colleague sighs again. That colleague is still overloaded. But Sanne feels less tension in her body, and less urge to take over. She feels how much room she has herself, and chooses whether to take on the task.</p>
+<p class="p" style="margin:0"><span class="cam" style="font-weight:600">She still likes to help. Now when she chooses to.</span></p>
+<p class="ps" style="margin-top:18px;font-size:13px;color:#7A6A5A">Example case from the Pattern Reset Handbook.</p>
 </div>
 <div class="c1">
 <h3 class="h3" style="font-size:24px;font-weight:400">What it feels like</h3>

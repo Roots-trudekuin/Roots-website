@@ -37,7 +37,7 @@ HOME = header("home") + f'''
 <p class="kick">Herken je dit?</p>
 <h2 class="h2" style="max-width:780px">Je wilde anders reageren. En toch nam het oude het over.</h2>
 <div style="margin-top:30px">
-{scene("Op je werk", "Deze week neem ik er niets meer bij.", "Je leidinggevende vraagt wie het project oppakt. Er valt een stilte. Je voelt onrust in je borst, je adem stokt even. &#8216;Ik doe het wel.&#8217; Je hoort het jezelf zeggen voordat je het besloten hebt.", "&#8217;s Avonds ben je boos op jezelf. En nu moet je het ook doen.")}
+{scene("Op je werk", "Deze week neem ik er niets meer bij.", "Er wordt een extra taak verdeeld. Een collega zucht: &#8216;Ik kan er nu echt niets meer bij hebben.&#8217; Je voelt onrust in je borst, en de drang om het over te nemen. &#8216;Ik pak het wel op.&#8217; Je hoort het jezelf zeggen voordat je het besloten hebt.", "Eerst opluchting. &#8217;s Avonds ben je boos op jezelf. Je agenda zat al vol.")}
 {scene("In je relatie", "Vanavond vertel ik rustig dat ik me alleen voelde.", "Je hebt de woorden klaar. Hij zucht en kijkt op zijn telefoon. En ineens hoor je jezelf scherp worden. Of je zegt &#8216;laat maar&#8217; en loopt de kamer uit.", "Je ligt wakker. Waarom lukt het me nou niet gewoon te zeggen wat ik voel?")}
 {scene("In een gesprek", "Ik luister eerst, en reageer daarna.", "Een collega zegt: &#8216;Mag ik je iets meegeven?&#8217; Je wangen worden warm. Je gaat uitleggen, verklaren, verdedigen. Je hoort niet eens meer wat ze eigenlijk zei.", "Achteraf weet je precies wat je liever had gezegd.")}
 {scene("Bij familie", "Ik laat me deze keer niet meeslepen.", "Op de verjaardag maakt je moeder die ene opmerking. Binnen een seconde voel je je weer twaalf. Je past je aan, en glimlacht.", "Je rijdt naar huis met een knoop in je maag.")}
@@ -51,7 +51,7 @@ HOME = header("home") + f'''
 <h2 class="h2" style="max-width:820px">Datzelfde moment. <span class="cam">Maar nu loopt het anders.</span></h2>
 <div class="grid3" style="margin-top:40px">
 {wish("Bij jezelf blijven", "Hij zucht en pakt zijn telefoon. Je merkt het. En je blijft bij jezelf. &#8216;Ik wil je iets vertellen. Wil je even naar me kijken?&#8217; En dan zeg je wat je voelde.")}
-{wish("Je grens aangeven", "De stilte valt na de vraag wie het oppakt. Je voelt hem, en je lijf blijft rustig. &#8216;Deze keer niet, mijn week zit vol.&#8217; Zonder uitleg. Zonder schuldgevoel achteraf.")}
+{wish("Je grens aangeven", "Een collega zucht: &#8216;Ik kan er niets meer bij hebben.&#8217; Je hoort het, en je lijf blijft rustig. Je voelt hoeveel ruimte je zelf hebt. &#8216;Deze keer niet, mijn week zit vol.&#8217; Zonder schuldgevoel achteraf.")}
 {wish("Luisteren zonder verdedigen", "&#8216;Mag ik je iets meegeven?&#8217; Je bent nieuwsgierig in plaats van gespannen. &#8216;Wat bedoel je precies?&#8217; En je hoort het hele verhaal.")}
 </div>
 <p class="lead" style="max-width:820px;margin-top:48px">Niet omdat je jezelf beter in de hand hebt. Maar omdat het oude patroon niet meer als eerste beslist. Hoe zou dat voelen? En wat zou je doen met al die ruimte?</p>
@@ -82,7 +82,7 @@ HOME = header("home") + f'''
 <li>{CHECK}<span>Waarom begrijpen en het automatisch aangaan van je patroon twee verschillende dingen zijn</span></li>
 <li>{CHECK}<span>De shift: kijken vanuit je neuro-biologie, niet alleen vanuit je verhaal</span></li>
 <li>{CHECK}<span>De drie stappen van ROOTS, op hoofdlijnen</span></li>
-<li>{CHECK}<span>Het verhaal van Sanne: dezelfde stilte, een andere uitkomst</span></li>
+<li>{CHECK}<span>Voorbeeldcasus Sanne: dezelfde zucht, een andere keuze</span></li>
 <li>{CHECK}<span>Met een link naar mijn gratis masterclass</span></li>
 </ul>
 <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap"><a class="btn" href="Optin.dc.html">Ja, stuur mij het handboek</a><span class="ps">Elf pagina&#8217;s. Direct in je mailbox.</span></div>
