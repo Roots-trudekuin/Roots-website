@@ -46,7 +46,7 @@ CHALLENGE = header("prog") + f'''
 
 <section class="sec"><div class="w">
 <div class="grid2" style="gap:48px;margin-bottom:10px"><div><p class="kick">Nu</p><h2 class="h2" style="font-size:32px">Wat er nu gebeurt</h2></div><div><p class="kick">Stel je voor</p><h2 class="h2" style="font-size:32px">Hetzelfde moment, een andere ervaring</h2></div></div>
-{pair("Een collega zucht: &#8216;Ik kan er nu echt niets meer bij hebben.&#8217; &#8216;Ik pak het wel op.&#8217; Het is eruit voordat je het besloten hebt.", "Dezelfde zucht. Je lijf blijft rustiger. Je voelt je eigen ruimte, en kiest zelf of je iets oppakt.")}
+{pair("In een vergadering zegt een collega op vermoeide toon dat er echt niets meer bij kan. &#8216;Ik pak het wel op.&#8217; Het is eruit voordat je het besloten hebt.", "Je hoort diezelfde vermoeide toon. Je lijf blijft rustig. Je kiest zelf of je iets oppakt.")}
 {pair("Je partner zegt iets op die ene toon. Je wordt fel, of je trekt je terug.", "Je hoort de toon. Je blijft bij jezelf, en zegt wat je eigenlijk bedoelde.")}
 {pair("Een collega geeft feedback. Je gaat uitleggen, verdedigen, verklaren.", "Je hoort wat er gezegd wordt, zonder dat de oude reactie het gesprek overneemt.")}
 {pair("Achteraf weet je precies wat je liever had gedaan. Maar op het moment zelf leek die keuze er niet te zijn.", "De keuze is er gewoon. Niet spectaculair. Vaak heel gewoon.")}
@@ -99,16 +99,17 @@ CHALLENGE = header("prog") + f'''
 </div></section>
 
 <section class="sec"><div class="w">
-<p class="kick">Een voorbeeld</p>
-<h2 class="h2" style="max-width:760px">Hoe dat eruitziet</h2>
+<p class="kick">Uit de praktijk</p>
+<h2 class="h2" style="max-width:760px">Hoe dat er in het echte leven uitziet</h2>
 <div class="row top" style="gap:56px;margin-top:20px">
 <div class="c1 card">
-<p class="cap">Voorbeeldcasus &#183; Sanne, 46, HR-manager</p>
-<p class="p">Sanne kent haar patroon door en door: ze neemt alles over. Ze weet waar het vandaan komt: een moeder die vaak ziek was. Als Sanne hulp nodig had, hoorde ze: &#8216;Ik kan er nu echt niets meer bij hebben.&#8217; Na haar burn-out pakt ze het anders aan: minder uren, grenzen, nee zeggen. Het gaat maanden goed.</p>
-<p class="p">Dan wordt in een vergadering een extra taak verdeeld. Een collega zucht, op diezelfde vermoeide toon: &#8216;Ik kan er nu echt niets meer bij hebben.&#8217; &#8216;Ik pak het wel op,&#8217; zegt Sanne, terwijl haar eigen agenda ook vol zit. Eerst opluchting. Later de extra belasting.</p>
-<p class="p">Een paar weken later zucht een collega weer. Die collega is nog steeds overbelast. Maar Sanne voelt minder spanning in haar lijf, en minder drang om het over te nemen. Ze voelt hoeveel ruimte ze zelf heeft, en kiest of ze de taak op zich neemt.</p>
-<p class="p" style="margin:0"><span class="cam" style="font-weight:600">Ze helpt nog steeds graag. Nu als ze het kiest.</span></p>
-<p class="ps" style="margin-top:18px;font-size:13px;color:#7A6A5A">Voorbeeldcasus uit het Handboek Patroon-Reset.</p>
+<p class="cap">Sanne, 46, HR-manager</p>
+<p class="p">Sanne kent haar patroon door en door. Ze pakt alles op. Jaren therapie, stapels boeken. Ze weet precies waar het vandaan komt. Na haar burn-out pakt ze het echt anders aan: minder uren, grenzen, nee zeggen. Het gaat maanden goed.</p>
+<p class="p">Dan zegt een collega in een vergadering op vermoeide toon: &#8216;Ik kan er nu echt niets meer bij hebben.&#8217; &#8216;Ik pak het wel op&#8217;, antwoordt Sanne. Ze hoort het zichzelf zeggen voordat ze het besloten heeft.</p>
+<p class="p">In de Trigger Breakfree Challenge brengt Sanne haar patroon in kaart. Ze ontdekt hoe ze steeds in dezelfde vicieuze cirkel terechtkomt en waar ze die kan doorbreken.</p>
+<p class="p">In een volgende vergadering hoort ze diezelfde vermoeide toon en dezelfde woorden. Dit keer blijft ze rustig. Ze denkt: &#8216;Ik heb al genoeg op mijn bordje. Laat een ander het maar doen.&#8217;</p>
+<p class="p" style="margin:0"><span class="cam" style="font-weight:600">Ze is nog steeds iemand die dingen oppakt. Nu als ze het kiest.</span></p>
+<p class="ps" style="margin-top:18px;font-size:13px;color:#7A6A5A">Praktijkvoorbeeld uit het Handboek Patroon-Reset.</p>
 </div>
 <div class="c1">
 <h3 class="h3" style="font-size:24px;font-weight:400">Hoe dat voelt</h3>
