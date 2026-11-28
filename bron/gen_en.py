@@ -75,7 +75,7 @@ EN = header_en("home") + f'''
 <p class="kick">Does this sound familiar?</p>
 <h2 class="h2" style="max-width:780px">You wanted to respond differently. And yet the old pattern took over.</h2>
 <div style="margin-top:30px">
-{scene("At work", "This week I&#8217;m not taking on anything extra.", "An extra task is being handed out. A colleague sighs: &#8216;I really can&#8217;t take on anything more right now.&#8217; You feel restlessness in your chest, and the urge to take over. &#8216;I&#8217;ll pick it up.&#8217; You hear yourself say it before you&#8217;ve decided.", "First relief. That evening you&#8217;re angry with yourself. Your diary was already full.")}
+{scene("At work", "This week I&#8217;m not taking on anything extra.", "An extra task is being handed out. A colleague says in a tired voice: &#8216;I really can&#8217;t take on anything else right now.&#8217; You feel restlessness in your chest, and the urge to take over. &#8216;I&#8217;ll take it on.&#8217; You hear yourself say it before you&#8217;ve decided.", "First relief. That evening you&#8217;re angry with yourself. Your diary was already full.")}
 {scene("In your relationship", "Tonight I&#8217;ll calmly tell him I felt alone.", "You have the words ready. He sighs and looks at his phone. And suddenly you hear yourself getting sharp. Or you say &#8216;never mind&#8217; and walk out of the room.", "You lie awake. Why can&#8217;t I just say what I feel?")}
 {scene("In a conversation", "I&#8217;ll listen first, and respond afterwards.", "A colleague says: &#8216;Can I give you some feedback?&#8217; Your cheeks get warm. You start explaining, justifying, defending. You don&#8217;t even hear what she actually said.", "Afterwards you know exactly what you would rather have said.")}
 {scene("With family", "I won&#8217;t get dragged in this time.", "At the birthday party your mother makes that one remark. Within a second you feel twelve again. You adapt, and smile.", "You drive home with a knot in your stomach.")}
@@ -89,7 +89,7 @@ EN = header_en("home") + f'''
 <h2 class="h2" style="max-width:820px">That same moment. <span class="cam">But now it unfolds differently.</span></h2>
 <div class="grid3" style="margin-top:40px">
 {wish("Staying with yourself", "He sighs and picks up his phone. You notice it. And you stay with yourself. &#8216;I want to tell you something. Will you look at me for a moment?&#8217; And then you say what you felt.")}
-{wish("Setting your boundary", "A colleague sighs: &#8216;I can&#8217;t take on anything more.&#8217; You hear it, and your body stays calm. You feel how much room you have yourself. &#8216;Not this time, my week is full.&#8217; No guilt afterwards.")}
+{wish("Setting your boundary", "A colleague says in a tired voice: &#8216;I really can&#8217;t take on anything else right now.&#8217; You hear it, and your body stays calm. You feel how much room you have yourself. &#8216;Not this time, my week is full.&#8217; No guilt afterwards.")}
 {wish("Listening without defending", "&#8216;Can I give you some feedback?&#8217; You feel curious instead of tense. &#8216;What exactly do you mean?&#8217; And you hear the whole story.")}
 </div>
 <p class="lead" style="max-width:820px;margin-top:48px">Not because you&#8217;ve got yourself better under control. But because the old pattern no longer decides first. How would that feel? And what would you do with all that space?</p>
@@ -120,7 +120,7 @@ EN = header_en("home") + f'''
 <li>{CHECK}<span>Why understanding your pattern and your pattern switching on automatically are two different things</span></li>
 <li>{CHECK}<span>The shift: looking from your neurobiology, not only from your story</span></li>
 <li>{CHECK}<span>The three stages of ROOTS, in outline</span></li>
-<li>{CHECK}<span>Example case Sanne: the same sigh, a different choice</span></li>
+<li>{CHECK}<span>From practice: Sanne, the same tired voice, a different choice</span></li>
 <li>{CHECK}<span>With a link to my free masterclass</span></li>
 </ul>
 <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap"><a class="btn" href="#">Yes, send me the handbook</a><span class="ps">Eleven pages. Straight to your inbox.</span></div>
